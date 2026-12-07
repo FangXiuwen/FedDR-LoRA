@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+*.pyc
+Logs/
+Model_Storage/
+Dataset/cifar_100/
+Dataset/cifar_10/
